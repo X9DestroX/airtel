@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e60000">
+  <link rel="icon" type="image/jpeg" href="assets/airtel-icon.jpg">
+  <meta name="description" content="Maquette promotionnelle Airtel Tchad — bienvenue et bonus gratuit.">
+  <title>Airtel Tchad — Bienvenue</title>
+  <style>
+    :root{--red:#e60000;--deep:#b90008;--ink:#191919;--muted:#686868;--cream:#fff9f7;--gold:#ffdf00}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Inter,Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
+    .topbar{height:9px;background:linear-gradient(90deg,#d90000 0 72%,#ffdf00 72% 82%,#174a9c 82% 91%,#d90000 91%)}
+    .wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+    header{display:flex;align-items:center;justify-content:space-between;padding:24px 0 18px;gap:20px}
+    .brand{display:flex;align-items:center;min-width:0}
+    .brand-logo{display:block;width:250px;max-width:100%;height:auto;object-fit:contain}
+    .campaign-tag{font-size:12px;color:#a60000;background:#fff0f0;border:1px solid #ffd1d1;padding:9px 13px;border-radius:30px;font-weight:700}
+    .hero{position:relative;overflow:hidden;border-radius:30px;background:linear-gradient(115deg,#fff 0%,#fff 49%,#fff0e9 100%);padding:42px 46px 36px;box-shadow:0 18px 55px #6c000012}
+    .hero:before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;right:-190px;top:-220px;background:radial-gradient(circle,#ffd5c5 0,#fff0e9 52%,transparent 70%);pointer-events:none}
+    .hero h1{position:relative;margin:0;color:var(--red);font-size:clamp(42px,7vw,82px);line-height:.95;letter-spacing:-4px;font-weight:950;text-transform:uppercase}
+    .underline{width:310px;max-width:60%;height:8px;border-radius:100%;background:var(--red);transform:rotate(-2deg);margin:18px 0 28px 6px}
+    .content{display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center;position:relative}
+    .welcome{background:linear-gradient(135deg,#f00000,#b90008);color:#fff;padding:30px;border-radius:24px 70px 24px 24px;box-shadow:0 16px 30px #c8000025}
+    .welcome h2{font-size:clamp(27px,4vw,43px);line-height:1.05;margin:0 0 15px;letter-spacing:-1.2px}
+    .welcome p{font-size:18px;line-height:1.55;margin:0;color:#fff9f9}
+    .welcome strong{color:var(--gold)}
+    .gift{font-size:42px;float:left;margin:0 15px 6px 0;line-height:1}
+    .visual{min-height:290px;display:grid;place-items:center;position:relative}
+    .tower{position:absolute;right:12%;top:4%;height:240px;width:100px;opacity:.9}
+    .tower:before{content:"";position:absolute;left:47px;top:0;width:6px;height:100%;background:linear-gradient(90deg,#9a3a2d,#ed8a6e,#8c2d2d);transform:skew(-8deg)}
+    .tower:after{content:"";position:absolute;inset:12px 15px;background:repeating-linear-gradient(0deg,transparent 0 28px,#b44b3b 29px 32px),linear-gradient(70deg,transparent 47%,#b44b3b 48% 50%,transparent 51%),linear-gradient(-70deg,transparent 47%,#b44b3b 48% 50%,transparent 51%);border-left:3px solid #b44b3b;border-right:3px solid #b44b3b;clip-path:polygon(44% 0,56% 0,100% 100%,0 100%)}
+    .phone{z-index:1;width:150px;height:260px;border:8px solid #242424;border-radius:28px;background:linear-gradient(150deg,#f90000,#a90008);box-shadow:0 22px 35px #4b000044;transform:rotate(8deg);display:flex;align-items:center;justify-content:center;color:#fff;text-align:center}
+    .phone:before{content:"";position:absolute;top:5px;width:46px;height:7px;border-radius:10px;background:#242424}
+    .phone-logo{font-size:21px;font-weight:900;line-height:1.1}.phone-logo span{display:block;font-size:42px;margin-bottom:10px}
+    .signal{position:absolute;right:4%;bottom:13%;width:76px;height:76px;border-radius:50%;background:var(--red);border:6px solid #fff;color:#fff;display:grid;place-items:center;font-size:30px;box-shadow:0 8px 20px #c00a2440}
+    .form-area{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;margin:34px 0 25px;align-items:start}
+    .form-card{background:#fff;border:1px solid #f0e6e4;border-radius:25px;padding:28px;box-shadow:0 15px 40px #50000012}
+    .form-card h3{font-size:23px;margin:0 0 20px}
+    label{display:block;font-weight:800;margin:0 0 8px}
+    .field{margin-bottom:17px}.field input{width:100%;height:53px;border:1.5px solid #c9c9c9;border-radius:12px;padding:0 16px;font:inherit;font-size:16px;outline:none;transition:.2s}
+    .field input:focus{border-color:var(--red);box-shadow:0 0 0 4px #e6000012}
+    .submit{width:100%;border:0;border-radius:50px;background:linear-gradient(90deg,#f00000,#c60000);color:#fff;font-size:20px;font-weight:900;padding:17px;cursor:pointer;box-shadow:0 9px 18px #c00a2430;transition:transform .2s,box-shadow .2s}
+    .submit:hover{transform:translateY(-2px);box-shadow:0 13px 22px #c00a2440}.submit:focus-visible{outline:3px solid #222;outline-offset:3px}
+    .form-note{font-size:12px;line-height:1.5;color:#777;margin:14px 2px 0}
+    .benefits{padding:15px 4px}.bonus-pill{display:inline-flex;align-items:center;gap:12px;background:var(--red);color:#fff;border-radius:50px;padding:13px 21px;font-size:21px;font-weight:900;margin-bottom:24px;box-shadow:0 8px 20px #d00a2430}.bonus-pill span{font-size:26px}
+    .benefits ul{list-style:none;padding:0;margin:0;display:grid;gap:20px}.benefits li{display:flex;align-items:flex-start;gap:12px;font-size:16px;line-height:1.45}.check{flex:none;width:26px;height:26px;border-radius:50%;background:#ed1717;color:#fff;display:grid;place-items:center;font-weight:900}
+    .notice{border:1px solid #ffd6d6;background:#fff7f7;color:#7d1717;border-radius:14px;padding:13px 15px;font-size:13px;line-height:1.5;margin-top:24px}
+    footer{margin-top:35px;background:linear-gradient(110deg,#a90008,#ed0000);color:#fff;padding:24px 0;border-radius:25px 25px 0 0}.foot{display:flex;align-items:center;justify-content:space-between;gap:20px}.signature strong{display:block;font-size:16px}.signature span{font-size:13px;opacity:.9}.foot-icons{font-size:22px;letter-spacing:12px}
+    .modal-backdrop{display:none;position:fixed;inset:0;background:#16000099;z-index:20;align-items:center;justify-content:center;padding:20px}
+    .modal-backdrop.show{display:flex}.modal{width:min(100%,420px);background:#fff;border-radius:24px;padding:30px 25px;text-align:center;box-shadow:0 24px 80px #0005;animation:pop .18s ease-out}
+    @keyframes pop{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:scale(1)}}
+    .modal-gift{font-size:54px;margin-bottom:8px}.modal h2{color:var(--red);font-size:27px;margin:0 0 10px}.modal p{color:#555;line-height:1.5;margin:0 0 22px}.modal small{display:block;color:#777;font-size:12px;margin-top:12px}.modal-close{border:0;border-radius:30px;background:var(--red);color:#fff;font-size:17px;font-weight:800;padding:13px 28px;cursor:pointer}
+    @media(max-width:800px){.wrap{width:min(100% - 28px,600px)}header{flex-wrap:wrap}.brand-logo{width:220px}.campaign-tag{margin-left:auto}.hero{padding:30px 23px;border-radius:22px}.hero h1{letter-spacing:-2px}.content,.form-area{grid-template-columns:1fr}.visual{min-height:230px}.tower{right:20%;height:200px}.phone{height:220px;width:130px}.signal{right:14%;bottom:10%}.welcome{border-radius:20px 48px 20px 20px}.benefits{padding:5px 4px 0}.foot{align-items:flex-start;flex-direction:column}.foot-icons{letter-spacing:8px}}
+    @media(max-width:420px){.brand-logo{width:190px}.campaign-tag{margin-left:0}.hero h1{font-size:40px}.welcome{padding:22px}.welcome p{font-size:16px}.form-card{padding:21px}.bonus-pill{font-size:18px}}
+  </style>
+</head>
+<body>
+  <div class="topbar"></div>
+  <div class="wrap">
+    <header>
+      <div class="brand" aria-label="Logo Airtel">
+        <img class="brand-logo" src="assets/airtel-wordmark.jpg" alt="Airtel — A reason to imagine">
+      </div>
+      <div class="campaign-tag">MAQUETTE DE CAMPAGNE</div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="main-title">
+        <h1 id="main-title">Airtel Tchad</h1>
+        <div class="underline"></div>
+        <div class="content">
+          <div class="welcome">
+            <div class="gift" aria-hidden="true">🎁</div>
+            <h2>Bienvenue sur<br>Airtel Tchad !</h2>
+            <p>Profitez de notre <strong>bonus gratuit</strong> et recevez nos excuses pour le dérangement du réseau.</p>
+          </div>
+          <div class="visual" aria-hidden="true">
+            <div class="tower"></div>
+            <div class="phone"><div class="phone-logo"><span>◔</span>airtel<br>Tchad</div></div>
+            <div class="signal">▂▅▇</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="form-area" aria-label="Formulaire de démonstration">
+        <form class="form-card" id="bonus-form">
+          <h3>Recevez votre bonus</h3>
+          <div class="field"><label for="nom">Nom</label><input id="nom" name="nom" type="text" placeholder="Entrez votre nom" autocomplete="name" required></div>
+          <div class="field"><label for="numero">Numéro</label><input id="numero" name="numero" type="tel" placeholder="Ex. 66 12 34 56" autocomplete="tel" inputmode="tel" required></div>
+          <div class="field"><label for="montant">Montant souhaité</label><input id="montant" name="montant" type="number" min="1" step="1" placeholder="Ex. 500, 1 000, 2 000" required></div>
+          <button class="submit" type="submit">➤ &nbsp; Envoyer</button>
+        </form>
+        <aside class="benefits">
+          <div class="bonus-pill"><span>🎁</span> Bonus gratuit</div>
+          <ul>
+            <li><span class="check">✓</span><span>Un geste commercial en compensation du dérangement du réseau.</span></li>
+            <li><span class="check">✓</span><span>Une expérience pensée pour les clients Airtel Tchad.</span></li>
+            <li><span class="check">✓</span><span>Bonus crédit, Internet ou appels selon les conditions de l'offre.</span></li>
+          </ul>
+          <div class="notice"><strong>Note de validation :</strong> offre, montants, critères d'éligibilité et traitement des données à confirmer par Airtel Tchad avant toute diffusion publique.</div>
+        </aside>
+      </section>
+    </main>
+  </div>
+  <footer>
+    <div class="wrap foot">
+      <div class="signature"><strong>Communication & Marketing</strong><span>Airtel Tchad · Maquette de présentation</span></div>
+      <div class="foot-icons" aria-hidden="true"></div>
+    </div>
+  </footer>
+  <div class="modal-backdrop" id="bonus-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-description">
+    <div class="modal">
+      <div class="modal-gift" aria-hidden="true">🎉</div>
+      <h2 id="modal-title">Félicitations ! Bonus reçu</h2>
+      <p id="modal-description">Votre demande a été envoyée avec succès.</p>
+      <button class="modal-close" id="modal-close" type="button">Fermer</button>
+    </div>
+  </div>
+  <script>
+    const bonusForm = document.getElementById('bonus-form');
+    const bonusModal = document.getElementById('bonus-modal');
+    const closeModal = () => bonusModal.classList.remove('show');
+    bonusForm.addEventListener('submit', function (event) {
+      event.preventDefault();
+      if (!bonusForm.reportValidity()) return;
+      bonusModal.classList.add('show');
+      document.getElementById('modal-close').focus();
+    });
+    document.getElementById('modal-close').addEventListener('click', closeModal);
+    bonusModal.addEventListener('click', function(event) { if (event.target === bonusModal) closeModal(); });
+    document.addEventListener('keydown', function(event) { if (event.key === 'Escape') closeModal(); });
+  </script>
+</body>
+</html>
